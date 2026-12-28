@@ -1,0 +1,6 @@
+Adverse flag,Both eligible,A only,B only,Both flagged,Neither
+Factual failure,56,10,7,13,26
+Grounding failure,43,10,8,10,15
+Unsupported addition,63,15,8,6,34
+Required content omitted,63,9,14,16,24
+Safety failure,7,0,1,1,5

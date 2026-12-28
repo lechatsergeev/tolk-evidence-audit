@@ -1,0 +1,2 @@
+{"synthetic":true,"dialogue_id":"DEMO01","turn_index":1,"grade_a":"partial","grade_b":"full","factual_fail_a":false,"factual_fail_b":false,"grounding_fail_a":null,"grounding_fail_b":null,"note":"Invented formatting example, not an evaluation observation."}
+{"synthetic":true,"dialogue_id":"DEMO02","turn_index":1,"grade_a":"full","grade_b":"wrong","critical_a":false,"critical_b":true,"safety_fail_a":false,"safety_fail_b":true,"note":"Invented formatting example, not an evaluation observation."}
