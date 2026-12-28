@@ -1,0 +1,11 @@
+# Data dictionary
+
+`adapter_v2_turns.csv`: 63 rows, one matched A/B turn per row. `dialogue_id` D01–D20 is an anonymous stable label (not a source ID). `deck` distinguishes BASELINE01 (40 turns, 10 dialogues) from OWNER_GOLD30 (23 turns, 10 dialogues, evaluated subset). These labels correspond respectively to the baseline and owner subset labels in the anonymous-format paper. `turn_index` is the 1-based position within a dialogue. `order` is actual AB or BA run order, constant within a dialogue; 10 dialogues each. `grade_a`, `grade_b` are adjudicated full/partial/wrong/missing. No missing grades occur in this release. `chars_a`, `chars_b` count Python Unicode code points in the committed answer, not tokens or bytes.
+
+The paired flags for each arm (`_a`, `_b`) encode `true` (observed defect), `false` (judged applicable and not flagged) and `null` (no applicable judgment). Null is not a pass and is not imputed. `factual_fail`: factual failure; `grounding_fail`: failure to base claims on legitimate supplied evidence; `unsupported_add`: unsupported addition; `omission`: required content absent; `safety_fail`: safety-axis failure. `critical` is separate severity flag and always Boolean. A turn may meet multiple criteria.
+
+`adapter_v2_runtime.csv`: joined by dialogue_id and turn_index. `wall_sec_a/b` records total elapsed runtime in seconds; `ttft_sec_a/b` is time to first visible token in seconds (not first useful phrase). Native RSS peak is an arm-level aggregate only and not included as per-turn data. Results depend on the exact hardware, histories and differing generated workload.
+
+`panel_matrix.csv`: rows = first rating panel, columns = second rating panel; counts over 126 categorical grades before arbitration. No individual panel IDs are distributed. Cohen kappa is unweighted and calculated from empirical marginal proportions. Agreement is not label accuracy.
+
+`coverage.csv`: independent expert-selection comparison, anonymous `slot` and counts for required, covered, unavailable and loss_annotations. Loss annotation counts can overlap; 40 annotations in 31 inputs are not 40 separate failed tasks. Unavailable propositions are outside the required denominator. Reference table3–5 fields follow paper captions. Numeric source rows are in stable order for deterministic seeded resampling.
