@@ -1,10 +1,22 @@
 cff-version: 1.2.0
-message: "If you use this numerical companion, please cite this version."
+message: "If you use this numerical companion, please cite this version and the associated preprint."
 title: "Tolk evidence audit: numerical companion to Where evidence is lost in an offline assistant"
 authors:
-  - name: "Tolk project"
-version: "1.0"
+  - family-names: Sergeev
+    given-names: Alexey
+    orcid: "https://orcid.org/0009-0005-0285-811X"
+version: "1.0.0"
 date-released: 2026-12-28
 type: dataset
 license: "CC-BY-4.0"
+repository-code: "https://github.com/lechatsergeev/tolk-evidence-audit"
 abstract: "Anonymized paired assessment outcomes and dependency-free reproduction of numerical tables and uncertainty measures. It does not enable model regeneration or independent regrading."
+preferred-citation:
+  type: article
+  title: "Where evidence is lost in an offline assistant: A paired audit of retrieval, tool use and dialogue after low-rank adaptation"
+  authors:
+    - family-names: Sergeev
+      given-names: Alexey
+      orcid: "https://orcid.org/0009-0005-0285-811X"
+  year: 2026
+  doi: "10.5281/zenodo.25726976"

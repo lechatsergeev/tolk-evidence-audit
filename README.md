@@ -14,7 +14,7 @@ Expected final line: `PASS: main numerical results match the paper. No model or 
 
 The 63 paired turns come from 20 dialogues in two open evaluation collections. A is the bare model; B activates a FINAL-only LoRA. The grouped evaluation contains 17 vs 20 full answers and 1 vs 1 wholly full dialogues. The interval is a descriptive 90% dialogue-cluster percentile bootstrap [−12.12, +20.63] percentage points, not independent evidence of a benefit. The script also checks the three-by-three grade matrix, common-applicability adverse flags, overlaps, equal-dialogue weighting, leave-one-dialogue-out sensitivity, initial two-turn prefixes, answer lengths, paired timing ratios, aggregate rater agreement and expert-selection coverage. The latter is a different experiment; never pool its counts with 63 turns.
 
-- `paper/Tolk_Astra_6.3.2.pdf`: latest anonymous-format review manuscript, without private revision identifiers. Publicly associating this companion with the project is not a guarantee of anonymous peer review. It is not a peer-reviewed publication.
+- `paper/where-evidence-is-lost-offline-assistant.pdf`: author preprint (not peer reviewed).
 - `data/adapter_v2_turns.csv`: 63 anonymized pairs, no original text or private test identifiers.
 - `data/adapter_v2_runtime.csv`: per-turn elapsed seconds and first-token seconds; no raw traces or device identifiers. Peak RSS remains an aggregate in the paper (not a per-turn measurement).
 - `data/panel_matrix.csv`: aggregate pre-arbitration categorical agreement, rather than individual judge keys.
@@ -27,4 +27,4 @@ The numerical release reproduces the specified recent trial; it intentionally do
 
 ## Citation and licenses
 
-See `CITATION.cff`. No DOI has been minted in this package yet; use the versioned repository release until an archive record is confirmed. Code is MIT (`LICENSE-CODE`); data, documentation and the manuscript are CC BY 4.0 (`LICENSE-DATA`), excluding third-party works referenced bibliographically. Citation metadata describes the companion artifact, not a claim about the human authorship of the anonymous manuscript.
+See `CITATION.cff`. Preprint DOI: https://doi.org/10.5281/zenodo.25726976. The companion archive has a separate identifier if archived in Zenodo. Code is MIT (`LICENSE-CODE`); data, documentation and the manuscript are CC BY 4.0 (`LICENSE-DATA`), excluding third-party works referenced bibliographically.
